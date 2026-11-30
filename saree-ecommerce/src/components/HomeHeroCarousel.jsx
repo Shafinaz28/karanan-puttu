@@ -14,7 +14,7 @@ const heroBanners = [
     copy: {
       align: "right",
       eyebrow: "Karnan Pattu Centre",
-      title: ["BEAUTIFUL TRADITIONAL", "SILK SAREES"],
+      title: ["Sell Your Old Silk", "Sarees in Bangalore"],
       body: "Explore Pattu, Kanchipuram, Mysore, Banarasi and wedding silk sarees, woven with tradition and care.",
       primaryCta: { label: "EXPLORE SAREES", to: "/shop" },
     },

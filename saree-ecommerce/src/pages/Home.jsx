@@ -175,6 +175,25 @@ export default function Home() {
     setShopLookIndex((current) => (current >= shopLookMaxIndex ? 0 : current + 1))
   }
 
+  useEffect(() => {
+    const siteTitle = "Karanan Pattu | Heritage Weaves"
+    const homeTitle = "Old Silk Saree Buyers in Bangalore | Karnan Pattu Center"
+    const homeDescription =
+      "Looking to sell old silk sarees in Bangalore? Contact Karnan Pattu Center for old Kanchipuram, Pattu, Mysore and Zari saree enquiries."
+    document.title = homeTitle
+    let meta = document.querySelector('meta[name="description"]')
+    if (!meta) {
+      meta = document.createElement("meta")
+      meta.setAttribute("name", "description")
+      document.head.appendChild(meta)
+    }
+    meta.setAttribute("content", homeDescription)
+    return () => {
+      document.title = siteTitle
+      meta.setAttribute("content", "")
+    }
+  }, [])
+
   return (
     <>
       <HomeHeroCarousel />
